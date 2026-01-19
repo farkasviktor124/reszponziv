@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind CSS (használata nem kötelező) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Reszponzív formázás – Programozási nyelvek</title>
+</head>
+<body class="bg-blue-100 min-h-screen">
+
+    <!-- ===== MENÜ ===== -->
+    <nav class = "bg-blue-200 px-6 py-4 flex justify-between items-center">
+        <!-- Bal oldali rész -->
+        <div>
+            <img src="logo.png" alt="Logo" class="w-8 h-8">
+            <span class="font-semibold text-lg text-blue-900">CodeHub</span>
+        </div>
+
+        <!-- Jobb oldali rész -->
+        <div>
+            <ul class = "flex gap-6 text-blue-900">
+                <li class="px-4 px-2 rounded-full hover:bg-blue-900 hover:text-white transition">Python</li>
+                <li class="px-4 py-2 rounded-full hover:bg-blue-900 hover:text-white transition">JavaScript</li>
+                <li class="px-4 py-2 rounded-full hover:bg-blue-900 hover:text-white transition">Java</li>
+                <li class="px-4 py-2 rounded-full hover:bg-blue-900 hover:text-white transition">C#</li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <!-- ===== TARTALMI RÉSZ ===== -->
+    <section class="flex flex-col items-center mt-10">
+
+        <!-- Címsor -->
+        <div>
+            <h1 class="text-2xl font-semibold text-blue-900 bg-blue-200 px-8 py-3 rounded-full mb-8">Programozási nyelvek</h1>
+        </div>
+
+        <!-- Kártyák -->
+        <div class="grid grid-cols-2 gap-6">
+
+            <div class="bg-white p-6 rounded-xl flex items-center gap-4 hover:border-8 hover:border-blue-900 transition">
+                <div>
+                    <img src="pythonlogo.png" alt="Python" class="w-16 h-16 rounded-xl">
+                </div>
+                <p class="text-lg font-medium text-blue-900">Python</p>
+            </div>
+
+            <div>
+                <div class="bg-white p-6 rounded-xl flex items-center gap-4 hover:border-8 hover:border-blue-900 transition">
+                    <img src="javascriptlogo.png" alt="JavaScript" class="w-16 h-16 rounded-xl">
+                </div>
+                <p class="text-lg font-medium text-blue-900 flex items-center gap-4">JavaScript</p>
+            </div>
+
+            <div>
+                <div class="bg-white p-6 rounded-xl flex items-center gap-4 hover:border-8 hover:border-blue-900 transition">
+                    <img src="javalogo.png" alt="Java" class="w-16 h-16 rounded-xl">
+                </div>
+                <p class="text-lg font-medium text-blue-900">Java</p>
+            </div>
+
+            <div>
+                <div class="bg-white p-6 rounded-xl flex items-center gap-4 hover:border-8 hover:border-blue-900 transition">
+                    <img src="csharplogo.png" alt="C#" class="w-16 h-16 rounded-xl">
+                </div>
+                <p class="text-lg font-medium text-blue-900">C#</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="mt-10"></footer>
+
+</body>
+</html>
